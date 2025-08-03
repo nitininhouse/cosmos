@@ -1,0 +1,12 @@
+[package]
+name = "constants"
+version = "0.1.0"
+authors = ["you"]
+edition = "2021"
+
+[lib]
+crate-type = ["rlib"]
+
+[dependencies]
+cosmwasm-std = "1.1.5"
+serde = { version = "1.0.137", default-features = false, features = ["derive"] }

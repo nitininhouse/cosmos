@@ -1,0 +1,10 @@
+[workspace]
+resolver = "2"
+members = [
+    "constants",
+    "hashlock",
+    "timelock",
+    "resolver_registry",
+    "fusion_order",
+    "escrow",
+]
